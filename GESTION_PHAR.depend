@@ -1,0 +1,43 @@
+# depslib dependency file v1.0
+1766092779 source:c:\users\walae\desktop\pharmaciec\gestion_phar\main.c
+	"types.h"
+	"utilisateur.h"
+	"medicament.h"
+	"fournisseur.h"
+	"vente.h"
+	"achat.h"
+	"stock.h"
+	"affichage.h"
+	<windows.h>
+	<conio.h>
+
+1766078212 c:\users\walae\desktop\pharmaciec\gestion_phar\utilisateur.h
+	"types.h"
+
+1766078283 c:\users\walae\desktop\pharmaciec\gestion_phar\types.h
+	<stdio.h>
+	<stdlib.h>
+	<string.h>
+	<time.h>
+
+1766076987 c:\users\walae\desktop\pharmaciec\gestion_phar\medicament.h
+	"types.h"
+
+1766076816 c:\users\walae\desktop\pharmaciec\gestion_phar\fournisseur.h
+	"types.h"
+
+1766076406 c:\users\walae\desktop\pharmaciec\gestion_phar\vente.h
+	"types.h"
+	"medicament.h"
+
+1766076293 c:\users\walae\desktop\pharmaciec\gestion_phar\achat.h
+	"types.h"
+	"medicament.h"
+
+1766075856 c:\users\walae\desktop\pharmaciec\gestion_phar\stock.h
+	"types.h"
+	"medicament.h"
+
+1766075736 c:\users\walae\desktop\pharmaciec\gestion_phar\affichage.h
+	"types.h"
+
